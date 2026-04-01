@@ -1,0 +1,7 @@
+{
+  "name": "Coca-Cola | Real Magic",
+  "description": "A premium, immersive digital experience for Coca-Cola, featuring liquid glassmorphism, cinematic storytelling, and AI-powered bottle customization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
